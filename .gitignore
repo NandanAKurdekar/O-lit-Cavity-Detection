@@ -1,0 +1,17 @@
+# Unity-specific
+/Library/
+/Logs/
+/Temp/
+/UserSettings/
+/obj/
+*.csproj
+O-lit_BurstDebugInformation_DoNotShip/
+
+# Build outputs
+*.apk
+UpgradeLog.htm
+
+# IDE
+.vs/
+.vscode/
+*.sln
